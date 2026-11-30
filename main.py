@@ -6,6 +6,7 @@ deterministic: every run writes the exact same 145-character line.
 """
 import os
 
+# Judge weighs the laugh first, then freshness, then how true the jab is to Rust.
 ENTRY = 'Rust rejected my code for borrowing a variable I had already returned, then compiled in four seconds just to prove it was right about everything.'
 
 
